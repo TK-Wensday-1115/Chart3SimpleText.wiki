@@ -8,3 +8,5 @@ void put(String name, String value)
 Klasa `SimpleTable` dziedziczy po klasie `GridPane` dostępnej w Java 8.
 
 Warto dodać, że z metod tej klasy - jak każdej innej klasy Java FX - można bezpiecznie korzystać jedynie w wątku aplikacji lub wywołując daną metodę wykorzystując `Platform.runLater(Runnable runnable)`.
+
+![Class diagram](https://github.com/TK-Wensday-1115/Chart3SimpleText/blob/master/misc/diagram.png)
